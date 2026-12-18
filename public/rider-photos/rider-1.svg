@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <filter id="grain1">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.45 0"/>
+      <feComposite in2="SourceGraphic" in="glitch" operator="in"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="600" fill="#0A0A0A"/>
+  
+  <!-- High Contrast B/W Skid Scene -->
+  <!-- Street Asphalts & Skid Mark -->
+  <polygon points="50,480 550,560 520,590 30,520" fill="#222222"/>
+  <path d="M 120 490 Q 300 450 480 530" stroke="#FDFBF7" stroke-width="28" stroke-dasharray="10 15" fill="none"/>
+  
+  <!-- Rider Silhouette in Skid Motion -->
+  <!-- Rear Wheel smoking -->
+  <ellipse cx="160" cy="460" rx="90" ry="90" fill="none" stroke="#FDFBF7" stroke-width="14"/>
+  <ellipse cx="160" cy="460" rx="30" ry="30" fill="#FDFBF7"/>
+  <!-- Smoke puffs -->
+  <circle cx="210" cy="430" r="35" fill="#EEEEEE" opacity="0.8"/>
+  <circle cx="245" cy="405" r="50" fill="#DDDDDD" opacity="0.7"/>
+  <circle cx="280" cy="380" r="40" fill="#CCCCCC" opacity="0.6"/>
+
+  <!-- Bike Frame -->
+  <polyline points="160,460 270,440 230,310 160,460" fill="none" stroke="#FDFBF7" stroke-width="16"/>
+  <polyline points="270,440 380,330 360,460 270,440" fill="none" stroke="#FDFBF7" stroke-width="16"/>
+  <line x1="380" y1="330" x2="400" y2="460" stroke="#FDFBF7" stroke-width="14"/>
+  <!-- Front Wheel -->
+  <ellipse cx="400" cy="460" rx="85" ry="85" fill="none" stroke="#FDFBF7" stroke-width="14"/>
+
+  <!-- Rider Body (Low aggressive crouch) -->
+  <path d="M 220 290 Q 280 230 350 250 L 370 310 L 330 330 Z" fill="#FDFBF7"/>
+  <!-- Helmet with Visor -->
+  <path d="M 330 220 C 330 180, 390 180, 400 230 L 350 245 Z" fill="#FDFBF7"/>
+  <!-- Spoke Card in Wheel -->
+  <rect x="145" y="410" width="30" height="42" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3" transform="rotate(25 145 410)"/>
+
+  <!-- Street Grunge & Halftone overlay -->
+  <circle cx="100" cy="150" r="80" fill="#222" opacity="0.5"/>
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">RAW STREET SKID // 01</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">PONTIANAK CENTRAL // 02:14 AM</text>
+  
+  <!-- Halftone Dots / Noise -->
+  <g fill="#FDFBF7" opacity="0.2">
+    <circle cx="50" cy="200" r="2"/><circle cx="80" cy="220" r="3"/><circle cx="120" cy="180" r="2"/>
+    <circle cx="520" cy="140" r="3"/><circle cx="480" cy="190" r="2"/><circle cx="550" cy="230" r="4"/>
+    <circle cx="450" cy="100" r="3"/><circle cx="380" cy="80" r="2"/><circle cx="300" cy="120" r="4"/>
+  </g>
+</svg>

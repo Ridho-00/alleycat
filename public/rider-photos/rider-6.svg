@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#111111"/>
+  <!-- Midnight coffee stall / pitstop -->
+  <!-- Awning / Tenda Warung Kopi -->
+  <polygon points="40,160 560,160 520,240 80,240" fill="#FDFBF7"/>
+  <!-- Stripes on awning -->
+  <polygon points="100,160 140,160 130,240 90,240" fill="#0A0A0A"/>
+  <polygon points="200,160 240,160 230,240 190,240" fill="#0A0A0A"/>
+  <polygon points="300,160 340,160 330,240 290,240" fill="#0A0A0A"/>
+  <polygon points="400,160 440,160 430,240 390,240" fill="#0A0A0A"/>
+  <polygon points="500,160 540,160 510,240 470,240" fill="#0A0A0A"/>
+
+  <!-- Steaming Coffee Glass -->
+  <rect x="260" y="320" width="80" height="120" rx="6" fill="#FDFBF7" stroke="#0A0A0A" stroke-width="6"/>
+  <!-- Liquid -->
+  <rect x="268" y="360" width="64" height="74" fill="#0A0A0A"/>
+  <!-- Steam lines -->
+  <path d="M 285 300 Q 275 270 295 240" stroke="#FDFBF7" stroke-width="4" fill="none"/>
+  <path d="M 315 300 Q 330 270 310 240" stroke="#FDFBF7" stroke-width="4" fill="none"/>
+
+  <!-- Track bikes leaned against curb -->
+  <ellipse cx="140" cy="460" rx="65" ry="65" fill="none" stroke="#FDFBF7" stroke-width="10"/>
+  <line x1="140" y1="460" x2="210" y2="400" stroke="#FDFBF7" stroke-width="12"/>
+  <ellipse cx="460" cy="460" rx="65" ry="65" fill="none" stroke="#FDFBF7" stroke-width="10"/>
+  <line x1="460" y1="460" x2="390" y2="400" stroke="#FDFBF7" stroke-width="12"/>
+
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">MIDNIGHT KOPI PITSTOP // 06</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">WARKOP FLAMBOYAN // 02:59 AM</text>
+</svg>

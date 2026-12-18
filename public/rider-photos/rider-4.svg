@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#000000"/>
+  <!-- Finish line crowd & victory roar -->
+  <!-- Heavy Grain & Crowd silhouette -->
+  <path d="M 0 450 Q 80 410 160 450 T 320 440 T 480 450 T 600 430 L 600 600 L 0 600 Z" fill="#262626"/>
+  <!-- Hands in air -->
+  <path d="M 140 370 L 150 420 L 130 420 Z" fill="#FDFBF7"/>
+  <path d="M 280 340 L 290 410 L 270 410 Z" fill="#FDFBF7"/>
+  <path d="M 450 350 L 460 410 L 440 410 Z" fill="#FDFBF7"/>
+  
+  <!-- Winning Rider Lifting Bike Overhead -->
+  <!-- Rider Body -->
+  <rect x="280" y="270" width="40" height="130" fill="#FDFBF7"/>
+  <circle cx="300" cy="240" r="28" fill="#FDFBF7"/>
+  <!-- Arms raised holding bike -->
+  <polyline points="280,280 230,170 260,160" stroke="#FDFBF7" stroke-width="18" stroke-linecap="round"/>
+  <polyline points="320,280 370,170 340,160" stroke="#FDFBF7" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Bike Overhead -->
+  <!-- Wheels -->
+  <ellipse cx="170" cy="120" rx="65" ry="65" fill="none" stroke="#FDFBF7" stroke-width="10"/>
+  <ellipse cx="430" cy="120" rx="65" ry="65" fill="none" stroke="#FDFBF7" stroke-width="10"/>
+  <!-- Frame -->
+  <polyline points="170,120 270,130 240,40 170,120" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+  <polyline points="270,130 370,60 350,130 270,130" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+  <line x1="370" y1="60" x2="430" y2="120" stroke="#FDFBF7" stroke-width="12"/>
+
+  <!-- Flares / Flash smoke -->
+  <circle cx="100" cy="320" r="60" fill="#555555" opacity="0.5"/>
+  <circle cx="500" cy="300" r="70" fill="#555555" opacity="0.5"/>
+
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">PODIUM SWEAT // 04</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">ALLEYCAT CHAMPION // 03:22 AM</text>
+</svg>

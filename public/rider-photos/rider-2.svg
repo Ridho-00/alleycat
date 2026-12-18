@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#111111"/>
+  <!-- Night Sprint under street lights -->
+  <!-- Conical Light Beam from above -->
+  <polygon points="300,0 120,600 480,600" fill="#333333" opacity="0.4"/>
+  <circle cx="300" cy="15" r="30" fill="#FDFBF7"/>
+
+  <!-- Two Sprinting Riders Silhouette -->
+  <!-- Rider 1 (Lead) -->
+  <circle cx="260" cy="240" r="35" fill="#FDFBF7"/>
+  <path d="M 230 260 L 330 270 L 310 370 L 220 350 Z" fill="#FDFBF7"/>
+  <ellipse cx="210" cy="450" rx="75" ry="75" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+  <ellipse cx="370" cy="450" rx="75" ry="75" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+  <polyline points="210,450 280,360 360,400 370,450" fill="none" stroke="#FDFBF7" stroke-width="14"/>
+
+  <!-- Spoke Cards Flying -->
+  <rect x="350" y="420" width="25" height="35" fill="#FDFBF7" stroke="#000" stroke-width="3" transform="rotate(30 350 420)"/>
+  <text x="356" y="445" font-family="'Space Grotesk', monospace" font-size="16" font-weight="bold" fill="#000">13</text>
+
+  <!-- Speed Lines -->
+  <line x1="20" y1="280" x2="180" y2="280" stroke="#FDFBF7" stroke-width="6" stroke-dasharray="30 20"/>
+  <line x1="40" y1="360" x2="160" y2="360" stroke="#FDFBF7" stroke-width="8" stroke-dasharray="40 15"/>
+  <line x1="10" y1="440" x2="120" y2="440" stroke="#FDFBF7" stroke-width="10" stroke-dasharray="25 25"/>
+
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">MIDNIGHT SPRINT // 02</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">CHECKPOINT 3 SPRINT // 02:48 AM</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#000000"/>
+  <!-- Rain storm slant lines -->
+  <g stroke="#FDFBF7" stroke-width="2" opacity="0.3">
+    <line x1="50" y1="0" x2="0" y2="200"/>
+    <line x1="150" y1="0" x2="100" y2="200"/>
+    <line x1="250" y1="0" x2="200" y2="200"/>
+    <line x1="350" y1="0" x2="300" y2="200"/>
+    <line x1="450" y1="0" x2="400" y2="200"/>
+    <line x1="550" y1="0" x2="500" y2="200"/>
+    <line x1="100" y1="250" x2="50" y2="450"/>
+    <line x1="200" y1="250" x2="150" y2="450"/>
+    <line x1="300" y1="250" x2="250" y2="450"/>
+    <line x1="400" y1="250" x2="350" y2="450"/>
+    <line x1="500" y1="250" x2="450" y2="450"/>
+  </g>
+
+  <!-- Keraton Wooden Gate Silhouette in Background -->
+  <polygon points="120,250 150,150 180,250" fill="#333"/>
+  <polygon points="420,250 450,150 480,250" fill="#333"/>
+  <rect x="150" y="220" width="300" height="25" fill="#333"/>
+
+  <!-- Water Splash & Rider Recovery -->
+  <path d="M 120 480 Q 220 380 320 490 Q 420 380 520 480" stroke="#FDFBF7" stroke-width="8" fill="none"/>
+  
+  <!-- Rider picking up track bike in rain -->
+  <circle cx="280" cy="330" r="30" fill="#FDFBF7"/>
+  <path d="M 260 360 L 320 370 L 300 460 L 250 450 Z" fill="#FDFBF7"/>
+  <ellipse cx="380" cy="450" rx="55" ry="55" fill="none" stroke="#FDFBF7" stroke-width="10"/>
+  <ellipse cx="200" cy="460" rx="55" ry="55" fill="none" stroke="#FDFBF7" stroke-width="10"/>
+
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">RAIN CRASH & RECOVER // 08</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">KAMPUNG BETING // 02:40 AM</text>
+</svg>

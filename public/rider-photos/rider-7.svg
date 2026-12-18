@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#0A0A0A"/>
+  <!-- Extreme close-up of bald shredded track tire with exposed threads -->
+  <!-- Rim & Spokes -->
+  <circle cx="300" cy="550" r="320" fill="none" stroke="#FDFBF7" stroke-width="45"/>
+  <circle cx="300" cy="550" r="280" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+
+  <!-- Skid patch bald spot -->
+  <path d="M 220 235 Q 300 220 380 235" stroke="#FF3366" stroke-width="30" fill="none"/>
+  
+  <!-- Exposed casing fabric threads -->
+  <g stroke="#FDFBF7" stroke-width="3">
+    <line x1="250" y1="230" x2="270" y2="250"/>
+    <line x1="265" y1="225" x2="285" y2="245"/>
+    <line x1="280" y1="220" x2="300" y2="240"/>
+    <line x1="295" y1="220" x2="315" y2="240"/>
+    <line x1="310" y1="225" x2="330" y2="245"/>
+    <line x1="325" y1="230" x2="345" y2="250"/>
+  </g>
+
+  <!-- Smoke puffs from hot rubber -->
+  <circle cx="280" cy="180" r="25" fill="#555" opacity="0.6"/>
+  <circle cx="310" cy="150" r="35" fill="#777" opacity="0.5"/>
+  <circle cx="330" cy="110" r="45" fill="#999" opacity="0.4"/>
+
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">TYRE SHRED SKID PATCH // 07</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">PASAR TENGAH SLICK // 02:20 AM</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Shadow -->
+  <polygon points="2,2 2,24 8,18 14,30 18,28 12,16 22,16" fill="#0A0A0A" transform="translate(2, 2)"/>
+  <!-- Oversized Pointer -->
+  <polygon points="2,2 2,24 8,18 14,30 18,28 12,16 22,16" fill="#FF3366" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="miter"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#0A0A0A"/>
+  <!-- Kapuas River Waterfront scene -->
+  <polygon points="0,380 600,420 600,600 0,600" fill="#1A1A1A"/>
+  <!-- Water Waves & Reflections -->
+  <path d="M 0 450 Q 150 430 300 450 T 600 450" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.4"/>
+  <path d="M 0 500 Q 150 480 300 500 T 600 500" stroke="#FFFFFF" stroke-width="6" fill="none" opacity="0.3"/>
+  
+  <!-- Dock wooden posts & railings -->
+  <rect x="80" y="280" width="16" height="150" fill="#FDFBF7"/>
+  <rect x="220" y="290" width="16" height="150" fill="#FDFBF7"/>
+  <rect x="360" y="300" width="16" height="150" fill="#FDFBF7"/>
+  <rect x="500" y="310" width="16" height="150" fill="#FDFBF7"/>
+  <line x1="60" y1="310" x2="540" y2="330" stroke="#FDFBF7" stroke-width="10"/>
+
+  <!-- Speeding Track Bike on Waterfront Deck -->
+  <ellipse cx="220" cy="390" rx="60" ry="60" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+  <ellipse cx="380" cy="390" rx="60" ry="60" fill="none" stroke="#FDFBF7" stroke-width="12"/>
+  <polyline points="220,390 290,320 370,350 380,390" fill="none" stroke="#FDFBF7" stroke-width="14"/>
+  <circle cx="310" cy="240" r="28" fill="#FDFBF7"/>
+  <path d="M 280 260 L 350 280 L 330 350 L 270 330 Z" fill="#FDFBF7"/>
+
+  <!-- Street Lamp Glow -->
+  <circle cx="500" cy="180" r="50" fill="#444" opacity="0.4"/>
+  <circle cx="500" cy="180" r="15" fill="#FFF"/>
+
+  <text x="50" y="80" font-family="'Space Grotesk', monospace" font-weight="900" font-size="32" fill="#FDFBF7" letter-spacing="4">WATERFRONT SPRINT // 05</text>
+  <text x="50" y="115" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#888888">TAMAN ALUN KAPUAS // 02:29 AM</text>
+</svg>

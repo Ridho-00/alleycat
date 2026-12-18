@@ -1,26 +1,145 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-bg-base: #FDFBF7;
+  --color-main-yellow: #E9FA00;
+  --color-hot-pink: #FF3366;
+  --color-neon-blue: #4D9FFF;
+  --color-brutal-black: #0A0A0A;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
+
+  --shadow-brutal: 4px 4px 0px #0A0A0A;
+  --shadow-brutal-lg: 6px 6px 0px #0A0A0A;
+  --shadow-brutal-xl: 8px 8px 0px #0A0A0A;
+  --shadow-brutal-sm: 2px 2px 0px #0A0A0A;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FDFBF7;
+  --foreground: #0A0A0A;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  --background: #0A0A0A;
+  --foreground: #FDFBF7;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html.dark {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-ibm-plex-mono), monospace;
+  overflow-x: hidden;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Custom Brutal Utilities */
+.border-brutal {
+  border: 4px solid #0A0A0A;
+}
+
+.dark .border-brutal {
+  border: 4px solid #FDFBF7;
+}
+
+.border-brutal-2 {
+  border: 2px solid #0A0A0A;
+}
+
+.dark .border-brutal-2 {
+  border: 2px solid #FDFBF7;
+}
+
+.border-brutal-3 {
+  border: 3px solid #0A0A0A;
+}
+
+.dark .border-brutal-3 {
+  border: 3px solid #FDFBF7;
+}
+
+.shadow-brutal {
+  box-shadow: 4px 4px 0px #0A0A0A;
+}
+
+.dark .shadow-brutal {
+  box-shadow: 4px 4px 0px #E9FA00;
+}
+
+.shadow-brutal-lg {
+  box-shadow: 6px 6px 0px #0A0A0A;
+}
+
+.dark .shadow-brutal-lg {
+  box-shadow: 6px 6px 0px #E9FA00;
+}
+
+.shadow-brutal-xl {
+  box-shadow: 8px 8px 0px #0A0A0A;
+}
+
+.dark .shadow-brutal-xl {
+  box-shadow: 8px 8px 0px #E9FA00;
+}
+
+.shadow-brutal-sm {
+  box-shadow: 2px 2px 0px #0A0A0A;
+}
+
+.dark .shadow-brutal-sm {
+  box-shadow: 2px 2px 0px #E9FA00;
+}
+
+/* Mechanical Push Transitions */
+.btn-press {
+  transition: transform 100ms linear, box-shadow 100ms linear;
+}
+
+.btn-press:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #0A0A0A;
+}
+
+.dark .btn-press:hover {
+  box-shadow: 6px 6px 0px #E9FA00;
+}
+
+.btn-press:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px #0A0A0A;
+}
+
+/* Custom Oversized Cursor */
+.cursor-oversized {
+  cursor: url('/cursor-oversized.svg') 12 12, pointer;
+}
+
+/* Marquee Animation - Ultra-steady, relaxed readable pace */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 75s linear infinite;
+}
+
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: marquee 95s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee-slow:hover {
+  animation-play-state: paused;
 }
